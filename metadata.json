@@ -1,0 +1,6 @@
+{
+  "name": "Hípica Los Valle — Escuela de Equitación en Brunete",
+  "description": "Escuela de Equitación Los Valle en Brunete (Madrid). Clases adaptadas a todos los niveles para niños y adultos: iniciación, doma clásica, salto, campamentos y paseos por el campo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
